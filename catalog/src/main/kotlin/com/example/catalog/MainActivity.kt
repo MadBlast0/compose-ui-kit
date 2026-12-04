@@ -9,8 +9,11 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        // For testing on a device: `am start ... --es section "Menus"` opens the catalog at that section.
+        // For testing on a device: `am start ... --es section "Menus"` opens the catalog at that section,
+        // `--ez dark false` starts it light, and `--es material "Frosted"` (a preset name, or "None") picks the material.
         val section = intent?.getStringExtra("section")
-        setContent { Catalog(section) }
+        val dark = intent?.takeIf { it.hasExtra("dark") }?.getBooleanExtra("dark", true)
+        val material = intent?.getStringExtra("material")
+        setContent { Catalog(section, dark, material) }
     }
 }

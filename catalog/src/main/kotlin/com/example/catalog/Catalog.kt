@@ -93,8 +93,17 @@ class CatalogSettings {
 
 /** The catalog: every component on one long page, over a coloured wash, with a glass dock floating at the bottom. */
 @Composable
-fun Catalog(openAt: String? = null) {
-    val settings = remember { CatalogSettings() }
+fun Catalog(openAt: String? = null, startDark: Boolean? = null, startMaterial: String? = null) {
+    val settings = remember {
+        CatalogSettings().apply {
+            startDark?.let { dark = it }
+            if (startMaterial.equals("None", ignoreCase = true)) {
+                useMaterial = false
+            } else {
+                Material.Presets.firstOrNull { it.first.equals(startMaterial, ignoreCase = true) }?.let { use(it.second) }
+            }
+        }
+    }
     val toasts = CatalogToasts
     var tab by remember { mutableIntStateOf(0) }
     // The status and navigation bar icons follow the catalog's theme, not the phone's: light icons on the dark page.

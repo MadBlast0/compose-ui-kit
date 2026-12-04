@@ -1,11 +1,44 @@
-# Compose UI Kit
+<h1 align="center">Compose UI Kit</h1>
+
+<p align="center">
+  A brand-neutral design system for Android, built with Jetpack Compose.<br>
+  82 components, theme tokens, motion, glass materials and icons: a base to start any app from.
+</p>
+
+<p align="center">
+  <a href="https://github.com/MadBlast0/compose-ui-kit/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/MadBlast0/compose-ui-kit?include_prereleases&sort=semver&style=flat-square&color=2ea44f"></a>
+  <a href="https://github.com/MadBlast0/compose-ui-kit/actions/workflows/release.yml"><img alt="Release build" src="https://img.shields.io/github/actions/workflow/status/MadBlast0/compose-ui-kit/release.yml?style=flat-square&label=release%20build"></a>
+  <a href="LICENSE"><img alt="Licence: Apache 2.0" src="https://img.shields.io/github/license/MadBlast0/compose-ui-kit?style=flat-square&color=blue"></a>
+  <img alt="Android 13+" src="https://img.shields.io/badge/Android-13%2B%20(API%2033)-3DDC84?style=flat-square&logo=android&logoColor=white">
+  <img alt="Kotlin 2.4" src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-UI-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/light-theme.webp" width="30%" alt="Light theme: theme switches and the material controls, with a clear glass navigation dock">
+  &nbsp;
+  <img src="docs/screenshots/glass-over-pictures.webp" width="30%" alt="Glass buttons, chips, segmented controls, toolbars and dock bending the pictures behind them">
+  &nbsp;
+  <img src="docs/screenshots/buttons.webp" width="30%" alt="Buttons, icon buttons, split button, reactions and button groups">
+</p>
+<p align="center">
+  <sub><b>Light theme and material controls</b> &nbsp;·&nbsp; <b>Glass over pictures</b> &nbsp;·&nbsp; <b>Buttons and actions</b></sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MadBlast0/compose-ui-kit/releases/latest"><img alt="Download the catalog APK" src="https://img.shields.io/badge/Download-catalog%20APK-2ea44f?style=for-the-badge&logo=android&logoColor=white"></a>
+</p>
+
+## About
 
 A neutral base for an Android app's UI, built with Jetpack Compose. It has 82 components, a theme (colours, a named
 colour palette, type, corner shapes and spacing), motion tokens (durations, easings, springs, staggers, delays and
 animated scales), materials (frost and glass for any surface), an icon set with icon morphing, and the Inter font.
 It has no product name, logo or app-specific code: rename it and build on it.
 
-A catalog app shows every component. Download its APK from the
+Every component can be drawn solid, frosted or in glass. The catalog app shows them all and lets you switch between
+light and dark, turn materials off, and try each preset (`None`, `Frosted`, `Frosted glass`, `Glass`, `Clear glass`,
+`Prism glass`) or tune frost, refraction and dispersion yourself. Download it from the
 [latest release](https://github.com/MadBlast0/compose-ui-kit/releases/latest) (Android 13 or newer).
 
 ## Layout
@@ -21,6 +54,7 @@ compose-ui-kit/                    The Gradle project (rename freely)
   .github/workflows/release.yml    Builds and publishes the catalog APK when a version tag is pushed
   catalog/                         A demo app showing every component
   temporary/                       Sample pictures used only by the catalog
+  docs/screenshots/                The screenshots in this README
   designsystem/                    The design system module
     build.gradle.kts
     src/main/kotlin/com/example/designsystem/
