@@ -1,4 +1,6 @@
 name: Release
+# Name each run after the version it releases, not the message of the commit the tag points at.
+run-name: Release ${{ github.ref_name }}
 
 on:
   push:
